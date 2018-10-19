@@ -19,13 +19,12 @@ List the current highscore entries
 		Requires `userUUID` to be set
 - `userUUID`: User UUID (Optional)
 	Highscore relative to best rank of specified user
-	`offset` and `size` are ignored, if `userUUID` is set
+	`baseRank` is ignored, if `userUUID` is set
 	Required, if value of `mode` is set to `local`
 - `baseRank`: Base rank, starts at 1 (Optional)
 	Ignored, if `userUUID` is set
 - `entries`: Number of highscore entries (Optional)
-	Ignored, if `userUUID` is set
-	Limited by `maxHighscoreSize`
+	Limited by `limits.maxHighscoreSize`
 
 ### Get parameters examples:
 
