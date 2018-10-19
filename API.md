@@ -2,7 +2,8 @@
 
 ## Get highscore
 List the current highscore entries
-### URI:
+
+### URI
 ```
 ./
 ```
@@ -27,14 +28,17 @@ List the current highscore entries
 	Limited by `maxHighscoreSize`
 
 ### Get parameters examples:
+
 #### Get online highscore for user:
 ```
 ?mode=online&appName=com.example.app&uuid=fc6f2410-e89f-4249-ab39-68260d3f9384
 ```
+
 #### Get stored local highscore for user
 ```
 ?mode=local&appName=com.example.app&uuid=fc6f2410-e89f-4249-ab39-68260d3f9384
 ```
+
 #### Get top 100
 ```
 ?mode=online&appName=com.example.app&baseRank=1&entries=100
@@ -70,7 +74,7 @@ If your app knows the app secret used, then this response can be validated.
 
 ## Post highscore
 
-#### URI:
+### URI
 ```
 ./
 ```
@@ -79,6 +83,7 @@ If your app knows the app secret used, then this response can be validated.
 *POST*
 
 ### Request body
+- `appName`: Application name
 - `userUUID`: Specified user to store highscore entries
 	If user UUID is not known, set the value of `userUUID` to an empty string
 - `highscores`: Highscore
@@ -94,6 +99,7 @@ If your app knows the app secret used, then this response can be validated.
 ### Request body example:
 ```json
 {
+	"appName": "com.example.app",
 	"userUUID": "fc6f2410-e89f-4249-ab39-68260d3f9384",
 	"highscores":
 	{
@@ -123,6 +129,63 @@ If your app knows the app secret used, then this response can be validated.
 }
 ```
 
+## Get message of the day
+
+### URI
+```
+./motd.php
+```
+
+### Method
+*GET*
+
+### GET parameters:
+- `appName`: Application name
+
+### GET parameters example
+```
+?appName=com.example.app
+```
+
+### Response body
+- `motd`: Message of the day
+
+#### Response body example:
+```json
+{
+	"motd": "This is an example message of the day."
+}
+```
+
+## Set message of the day
+
+### URI
+```
+./motd.php
+```
+
+### Request body
+- `appName`: Application name
+- `motd`: Message of the day
+
+### Request body example
+```json
+{
+	"appName": "com.example.app",
+	"motd": "This is an example message of the day."
+}
+```
+
+### Response body
+- `motd`: Accepted message of the day
+
+### Example response body
+```json
+{
+	"motd": "This is an example message of the day."
+}
+```
+
 ## Error response
 
 #### Response body
@@ -134,7 +197,7 @@ If your app knows the app secret used, then this response can be validated.
 ### Response example
 ```json
 {
-	"errorID": "example.error.id",
+	"errorID": "example.error",
 	"error": "An example error."
 }
 ```
