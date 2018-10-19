@@ -25,6 +25,7 @@ You can copy `./includes/config.example.json` to `./includes/config.json` and wo
 - `limits`: Limits
 	- `maxInfractionPoints`: Maximal infraction points
 	- `rateLimit`: Rate limit
+	- `rateLimitTime`: Rate limit time
 	- `maxHighscoreSize`: Maximal highscore size at response
 - `globalSecrets`: Global secrets
 	- `appSecret`: Temporary application secret for unspecified applications
@@ -47,14 +48,18 @@ You can copy `./includes/config.example.json` to `./includes/config.json` and wo
 	},
 	"limits": {
 		"maxInfractionPoints": 10,
-		"rateLimit": 1,
+		"rateLimit": 10,
+		"rateLimitTime": 2,
 		"maxHighscoreSize": 100
 	},
 	"globalSecrets": {
 		"appSecret": "OiId3Vk2zIs4ly0giR12joMMOnwcGXVk0uPB2dZ0lWdVyPS8PZ37AjOD7Xj9WyWp"
 	},
 	"globalAppPrivileges": {
-		"example.privilege": 1
+		"highscores.read": 1,
+		"highscores.write": 0,
+		"motd.read": 1,
+		"motd.write": 0
 	}
 }
 ```
