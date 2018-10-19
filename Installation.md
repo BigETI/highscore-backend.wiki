@@ -54,7 +54,7 @@ You can copy `./includes/config.example.json` to `./includes/config.json` and wo
 		"appSecret": "OiId3Vk2zIs4ly0giR12joMMOnwcGXVk0uPB2dZ0lWdVyPS8PZ37AjOD7Xj9WyWp"
 	},
 	"globalAppPrivileges": {
-		"example.privilege": 1,
+		"example.privilege": 1
 	}
 }
 ```

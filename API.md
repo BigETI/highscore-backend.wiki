@@ -134,7 +134,7 @@ If your app knows the app secret used, then this response can be validated.
 ### Response example
 ```json
 {
-	"errorID": "example.error.id"
+	"errorID": "example.error.id",
 	"error": "An example error."
 }
 ```
