@@ -173,7 +173,8 @@ If your app knows the app secret used, then this response can be validated.
 ```json
 {
 	"appName": "com.example.app",
-	"motd": {
+	"motd":
+	{
 		"motd": "This is an example message of the day.",
 		"id": "616B28CA271D2266E49403BFD864A1C1076134F2FC81B86DF0918F4995D49B40FBBB711EA511D81DAE05D1A3BDECD4D835D7FB8E65EB558BCE8883F29AE6C746"
 	}
@@ -188,8 +189,11 @@ If your app knows the app secret used, then this response can be validated.
 ### Example response body
 ```json
 {
-	"motd": "This is an example message of the day.",
-	"id": "616B28CA271D2266E49403BFD864A1C1076134F2FC81B86DF0918F4995D49B40FBBB711EA511D81DAE05D1A3BDECD4D835D7FB8E65EB558BCE8883F29AE6C746"
+	"motd":
+	{
+		"motd": "This is an example message of the day.",
+		"id": "616B28CA271D2266E49403BFD864A1C1076134F2FC81B86DF0918F4995D49B40FBBB711EA511D81DAE05D1A3BDECD4D835D7FB8E65EB558BCE8883F29AE6C746"
+	}
 }
 ```
 
