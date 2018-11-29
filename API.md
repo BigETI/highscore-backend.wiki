@@ -44,11 +44,7 @@ List the current highscore entries
 ```
 
 ### Response body
-- `highscores`
-	- `score`: Player score
-	- `tries`: Number of tries
-	- `level`: Level
-	- `name`: Username of the highscore entry
+- `highscores`: Highscore entries
 - `baseRank`: Base rank, minimum value is 1
 - `id`: Hash of response
 	Requires app secret to validate
@@ -60,8 +56,6 @@ List the current highscore entries
 	[
 		{
 			"score": 1000,
-			"tries": 10,
-			"level": 10,
 			"name": "BigETI"
 		}
 	],
@@ -87,10 +81,6 @@ If your app knows the app secret used, then this response can be validated.
 	If user UUID is not known, set the value of `userUUID` to an empty string
 - `highscores`: Highscore
 	- `highscores` : Highscore entries
-		- `score`: Player score
-		- `tries`: Number of tries
-		- `level`: Level
-		- `name`: Username of the highscore entry
 	- `baseRank`: Base rank, minimum value should be 1
 	- `id`: Hash of request
 		Requires app secret to generate
@@ -106,8 +96,6 @@ If your app knows the app secret used, then this response can be validated.
 		[
 			{
 				"score": 1000,
-				"tries": 10,
-				"level": 10,
 				"name": "BigETI"
 			}
 		],

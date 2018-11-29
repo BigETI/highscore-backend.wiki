@@ -22,6 +22,13 @@ You can copy `./includes/config.example.json` to `./includes/config.json` and wo
 		- `passwd`: DBMS password
 	- `tables`: Obfuscated table names
 		alias => obfuscated table name
+	- `highscoreFields`: Highscore fields
+		- `field`: Field name
+		- `sortCriteria`: Sort criteria
+			0: Ascending
+			1: Descending
+		- `isNumeric`: Is field numeric
+	- `hashOrder`: Hash order
 - `limits`: Limits
 	- `maxInfractionPoints`: Maximal infraction points
 	- `rateLimit`: Rate limit
@@ -44,7 +51,23 @@ You can copy `./includes/config.example.json` to `./includes/config.json` and wo
 		},
 		"tables": {
 			"example_table": "rrmaT1dle2frus0Tgp9nmq8cTVfMDLsvjcRVU5RmD7iWWl10RpMFbrsGYiyxJzg8"
-		}
+		},
+		"highscoreFields": [
+			{
+				"field": "score",
+				"sortCriteria": 1,
+				"isNumeric": true
+			},
+			{
+				"field": "name",
+				"sortCriteria": 0,
+				"isNumeric": false
+			}
+		],
+		"hashOrder": [
+			"name",
+			"score"
+		]
 	},
 	"limits": {
 		"maxInfractionPoints": 10,
